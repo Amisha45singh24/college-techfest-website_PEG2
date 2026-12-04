@@ -1,0 +1,113 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>404 - Page Not Found | College TechFest</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background: #071426;
+            color: #ffffff;
+            font-family: Arial, sans-serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .error-container {
+            max-width: 650px;
+        }
+
+        .logo {
+            color: #c5f36b;
+            font-size: 18px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            margin-bottom: 35px;
+        }
+
+        .error-number {
+            font-size: clamp(110px, 22vw, 190px);
+            font-weight: 900;
+            line-height: 1;
+            color: #c5f36b;
+            text-shadow: 0 0 35px rgba(197, 243, 107, 0.15);
+        }
+
+        h1 {
+            font-size: clamp(25px, 5vw, 38px);
+            margin: 25px 0 15px;
+        }
+
+        .description {
+            color: #aab8ca;
+            font-size: 16px;
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+
+        .home-button {
+            display: inline-block;
+            background: #c5f36b;
+            color: #071426;
+            padding: 15px 30px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s ease;
+        }
+
+        .home-button:hover {
+            background: #ffffff;
+            transform: translateY(-3px);
+        }
+
+        .footer {
+            margin-top: 55px;
+            color: #718096;
+            font-size: 13px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="error-container">
+
+        <div class="logo">COLLEGE TECHFEST 2026</div>
+
+        <div class="error-number">404</div>
+
+        <h1>Oops! Page Not Found</h1>
+
+        <p class="description">
+            Looks like you've taken a wrong turn!
+            The page you're looking for doesn't exist
+            or may have been moved.
+        </p>
+
+        <a href="index.html" class="home-button">
+            ← Back to Homepage
+        </a>
+
+        <div class="footer">
+            © 2026 College TechFest | Built by students, for students.
+        </div>
+
+    </main>
+
+</body>
+</html>
